@@ -1,0 +1,6 @@
+{
+  "name": "El Kiosko D' Arepas",
+  "description": "Juego de cocina callejera venezolana: prepara arepas, empanadas, cachapas y tequeños al ritmo de la barra criolla.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
